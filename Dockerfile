@@ -1,5 +1,5 @@
 # Stage 1: Build pgbouncer from source on Alpine
-FROM alpine:3.21 AS builder
+FROM alpine:3.23 AS builder
 
 RUN apk add --no-cache \
     autoconf \
@@ -26,7 +26,7 @@ RUN make -j$(nproc)
 RUN strip pgbouncer
 
 # Stage 2: Minimal runtime image
-FROM alpine:3.21
+FROM alpine:3.23
 
 RUN apk add --no-cache \
     ca-certificates \
