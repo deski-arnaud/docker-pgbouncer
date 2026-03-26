@@ -1,0 +1,5 @@
+.git
+.github
+*.md
+cross-compile-linux.sh
+build-linux-x86_64/

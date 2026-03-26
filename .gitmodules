@@ -1,0 +1,4 @@
+[submodule "pgbouncer"]
+	path = pgbouncer
+	url = https://github.com/deski-arnaud/pgbouncer
+	branch = sni_for_all
